@@ -1,5 +1,9 @@
 # PsychGraph v2.1 — Dashboard Radar Risiko Blunder Catur Blitz
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://dashboard-fp-asml-ybg5zamoyuwr8yq9zowxge.streamlit.app/)
+
+**Live Demo:** https://dashboard-fp-asml-ybg5zamoyuwr8yq9zowxge.streamlit.app/
+
 Aplikasi web interaktif berbasis **Streamlit** untuk memprediksi probabilitas *blunder* sekuensial secara *realtime* pada catur Blitz daring menggunakan model terlatih **PsychGraph Inverted Transformer dengan Prior Kausal** (`970.767` parameter).
 
 > **Konteks Riset:** *Prediksi Risiko Blunder pada Catur Blitz Menggunakan PsychGraph Inverted Transformer dengan Prior Kausal* — Final Project EAS ASML (Kelompok 2), Departemen Statistika, Fakultas Sains dan Analitika Data, Institut Teknologi Sepuluh Nopember (ITS).
@@ -68,6 +72,7 @@ dashboard/
 │   └── model.py                    # Arsitektur PyTorch PsychGraphITransformer & inferensi CPU
 ├── streamlit_app.py                # Entrypoint multipage st.navigation & pengaturan sidebar
 ├── requirements.txt                # Dependensi Python (PyTorch CPU)
+├── packages.txt                    # Paket sistem Linux opsional (Stockfish untuk Streamlit Cloud)
 ├── .gitignore
 └── README.md
 ```
@@ -105,7 +110,10 @@ Buka `http://localhost:8501` di browser. Panduan interaktif akan muncul otomatis
 
 ## Deploy ke Streamlit Community Cloud
 
-Karena folder `artifacts/` bersifat mandiri (`~3,78 MB`, tanpa Git LFS) dan `requirements.txt` menggunakan wheel PyTorch CPU:
+Dashboard ini sudah aktif dan dapat langsung dicoba melalui tautan berikut:  
+**https://dashboard-fp-asml-ybg5zamoyuwr8yq9zowxge.streamlit.app/**
+
+Karena folder `artifacts/` bersifat mandiri (`~3,78 MB`, tanpa Git LFS), `requirements.txt` menggunakan wheel PyTorch CPU, dan `packages.txt` menyertakan Stockfish untuk Linux Cloud:
 
 1. Push folder `dashboard/` ke repositori GitHub Anda.
 2. Buka [share.streamlit.io](https://share.streamlit.io) → klik **New app**.
