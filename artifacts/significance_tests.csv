@@ -1,0 +1,4 @@
+Comparison,Delta PR-AUC,CI 95% Low,CI 95% High,p-value
+PsychGraph v2.1 vs. Tier 1: 2-Layer LSTM (Baseline),0.01092,0.00839,0.0136,0.0
+PsychGraph v2.1 vs. Tier 2a: PatchTST (ICLR 2023),0.05311,0.04858,0.05776,0.0
+PsychGraph v2.1 vs. Tier 2b: Vanilla iTransformer (ICLR 2024),0.05745,0.053,0.06237,0.0

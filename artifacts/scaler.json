@@ -1,0 +1,53 @@
+{
+  "channels": [
+    "win_prob_before",
+    "own_wploss",
+    "opp_wploss",
+    "eval_volatility_3",
+    "log_clock_rem",
+    "clock_frac_rem",
+    "clock_advantage",
+    "own_think_log",
+    "clock_burn_ratio",
+    "opp_think_log",
+    "graph_fragility",
+    "fragility_delta",
+    "legal_moves_norm",
+    "piece_tension"
+  ],
+  "mean": [
+    0.561314,
+    0.03454,
+    0.037541,
+    0.030288,
+    4.747215,
+    0.740915,
+    -0.009493,
+    1.245077,
+    0.043871,
+    1.218904,
+    0.091579,
+    0.004904,
+    0.70663,
+    0.138203
+  ],
+  "std": [
+    0.185852,
+    0.072122,
+    0.078552,
+    0.04465,
+    0.694435,
+    0.288164,
+    0.169374,
+    0.800322,
+    0.076959,
+    0.815444,
+    0.153581,
+    0.151505,
+    0.220339,
+    0.096735
+  ],
+  "n_train": 1020476,
+  "n_val": 219189,
+  "n_test": 216857
+}
